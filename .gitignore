@@ -1,0 +1,9 @@
+node_modules/
+*.class
+target/
+*.jar
+*.war
+.idea/
+*.iml
+.vscode/
+.DS_Store
